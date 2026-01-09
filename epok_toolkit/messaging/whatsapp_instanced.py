@@ -1,4 +1,4 @@
-from colorstreak import log
+from colorstreak import Logger as log
 from .whatsapp import WhatsappClient
 from django.conf import settings
 from celery import shared_task
@@ -25,12 +25,10 @@ def send_whatsapp_media_async(number: str, media_b64: str, filename: str, captio
 
 
 def send_text(number: str, message: str):
-    from colorstreak import log
     log.library(f"Programando tarea para {number}")
     send_whatsapp_message_async.delay(number, message)
     
 
 def send_media(number: str, media_b64: str, filename: str, caption: str, mediatype: str = "document", mimetype: str = "application/pdf"):
-    from colorstreak import log
     log.library(f"Programando tarea para enviar media a {number}")
     send_whatsapp_media_async.delay(number, media_b64, filename, caption, mediatype, mimetype)

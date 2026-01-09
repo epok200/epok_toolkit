@@ -3,7 +3,7 @@ from rest_framework import viewsets
 from rest_framework_extensions.cache.mixins import CacheResponseMixin
 from rest_framework_extensions.cache.decorators import cache_response
 from django.views.decorators.cache import cache_page
-from colorstreak import log
+from colorstreak import Logger as log
 from functools import wraps
 from django.utils.decorators import method_decorator
 # --- clave por usuario + params + página ----------------------

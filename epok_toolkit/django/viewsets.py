@@ -2,7 +2,7 @@
 from rest_framework import viewsets
 from rest_framework.pagination import PageNumberPagination
 from rest_framework.permissions import IsAuthenticated
-from colorstreak import log
+from colorstreak import Logger as log
 
 class DefaultPagination(PageNumberPagination):
     """
