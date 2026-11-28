@@ -255,7 +255,7 @@ wheels = [
 
 [[package]]
 name = "epok-toolkit"
-version = "1.12.7"
+version = "1.12.8"
 source = { editable = "." }
 dependencies = [
     { name = "celery", extra = ["redis"] },
